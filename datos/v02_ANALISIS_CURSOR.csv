@@ -1,0 +1,302 @@
+ID	AMOUNT_EVENT	DATE	EVENT	HOURS	TOPICS	PLATFORM	CITY	COUNTRY	REGISTERED
+C_1	1	6/05/2025	Meetup	3	Use Cursor	In-person	Berlin	Germany	25
+C_2	1	8/05/2025	Meetup	3	Use Cursor	In-person	Stockholm	Sweden	193
+C_3	1	10/05/2025	Workshop	1	Cursor Intro 	Virtual	Kuala Lumpur	Malaysia	80
+C_4	1	10/05/2025	Meetup	2	Use Cursor	In-person	Medellin	Colombia	88
+C_5	1	12/05/2025	Meetup	2	Founder	In-person	Tel Aviv	Israel	200
+C_6	1	15/05/2025	Meetup	3	Use Cursor	In-person	Barcelona	Spain	220
+C_7	1	15/05/2025	Meetup	3	Diferente temas	In-person	Toronto	Canada	25
+C_8	1	22/05/2025	Meetup	2	Diferente temas	In-person	Bangalore	India	25
+C_9	1	22/05/2025	Community	1	 Cofounder/CEO	Virtual	Virtual	Virtual	30
+C_10	1	22/05/2025	Meetup	2	building community	In-person	Houston	USA	74
+C_11	1	27/05/2025	Meetup	3	Vibe Coding	In-person	Bogota	Colombia	98
+C_12	1	27/05/2025	Meetup	3	Cursor-curious	In-person	Prague	Czech Republic	400
+C_13	1	28/05/2025	Meetup	3	future of programming with AI	In-person	Riyadh	Saudi Arabia	25
+C_14	1	29/05/2025	Meetup	4	Cursor-curious	In-person	Bangkok	Thailand	153
+C_15	1	4/06/2025	Meetup	2	Cursor-curious	In-person	Florence	Italy	78
+C_16	1	5/06/2025	Meetup	2	Cursor-curious	In-person	Montevideo	Uruguay	120
+C_17	1	6/05/2025	Meetup	3	Cursor-curious	In-person	Tokyo	Japan	349
+C_18	1	8/06/2025	Meetup	6	Cursor-curious	In-person	Shenzhen	China	325
+C_19	1	10/06/2025	Meetup	3	Cursor-curious	In-person	Halifax	Canada	25
+C_20	1	12/06/2025	Meetup	3	Cursor-curious	In-person	Istanbul	Turkey	114
+C_21	1	12/06/2025	Meetup	1	Cursor-curious	In-person	Ottawa	Canada	25
+C_22	1	13/06/2025	Meetup	3	Use Cursor	In-person	Sao Paulo	Brazil	81
+C_23	1	13/06/2025	Meetup	3	Use Cursor	In-person	Seoul	South Korea	145
+C_24	1	14/06/2025	Meetup	2	creating a website	In-person	Surabaya	Indonesia	50
+C_25	1	17/06/2025	Meetup	3	Vibe Coding	In-person	London	United Kingdom	25
+C_26	1	17/06/2025	Meetup	3	Use Cursor	In-person	Las Vegas	USA	80
+C_27	1	19/06/2025	Meetup	4	hack night	In-person	Tallinn	Estonia	77
+C_28	1	19/06/2025	Meetup	2	Cursor-curious	In-person	Athens	Greece	25
+C_29	1	22/06/2025	Meetup	4	AI-powered coding tips	In-person	Taipei	Taiwan	74
+C_30	1	24/06/2025	Meetup	2	Use Cursor	In-person	Madrid	Spain	173
+C_31	1	24/06/2025	Meetup	2	live demos	In-person	Lisbon	Portugal	100
+C_32	1	24/06/2025	Meetup	2	Cursor-curious	In-person	Belo Horizonte	Brazil	67
+C_33	1	24/06/2025	Meetup	2	vibe coding 	In-person	Houston	USA	131
+C_34	1	24/06/2025	Meetup	3	Cursor-curious	In-person	Seattle	USA	302
+C_35	1	28/06/2025	Meetup	4	Cursor-curious	In-person	Philippines	Philippines	76
+C_36	1	28/06/2025	Meetup	4	Cursor-curious	In-person	Beijing	China	475
+C_37	1	28/06/2025	Meetup	2	 experiences	In-person	Ho Chi Minh	Vietnam	223
+C_38	1	2/07/2025	Hackathon	2	Hackthon	In-person	Shenzhen	China	137
+C_39	1	3/07/2025	Meetup	2	Cursor-curious	In-person	Copenhagen	Denmark	86
+C_40	1	4/07/2025	Meetup	2	Cursor-curious	In-person	Pakistan	Pakistan	271
+C_41	1	7/07/2025	Meetup	3	Cursor-curious	In-person	Halifax	Canada	110
+C_42	1	8/07/2025	Meetup	3	Cursor-curious	In-person	Vancouver	Canada	96
+C_43	1	9/07/2025	Meetup	4	Cursor-curious	In-person	Sydney	Australia	150
+C_44	1	9/07/2025	Meetup	4	Cursor-curious	In-person	Nantes	France	25
+C_45	1	10/07/2025	Meetup	3	Cursor-curious	In-person	Kyiv	Ukraine	206
+C_46	1	10/07/2025	Meetup	4	Cursor-curious	In-person	Paris	France	75
+C_47	1	10/07/2025	Meetup	3	Cursor-curious	In-person	Zürich	Switzerland	105
+C_48	1	10/07/2025	Meetup	3	Cursor-curious	In-person	Buenos Aires	Argentina	140
+C_49	1	11/07/2025	Meetup	2	Cursor-curious	In-person	Hong Kong	China	25
+C_50	1	11/07/2025	Meetup	2	Cursor-curious	In-person	Chicago	USA	64
+C_51	1	12/07/2025	Meetup	4	Cursor-curious	In-person	Hangzhou	China	627
+C_52	1	16/07/2025	Hackathon	4	Hack Night	In-person	Athens	Greece	30
+C_53	1	16/07/2025	Meetup	3	Cursor-curious	In-person	Amsterdam	Netherlands	25
+C_54	1	17/07/2025	Meetup	2	Cursor-curious	In-person	Boston	USA	78
+C_55	1	17/07/2025	Meetup	2	Cursor-curious	In-person	Ottawa	Canada	25
+C_56	1	19/07/2025	Meetup	2	Cursor-curious	In-person	Bolivia	Bolivia	89
+C_57	1	20/07/2025	Meetup	4	Cursor-curious	In-person	Guangzhou	China	691
+C_58	1	24/07/2025	Meetup	3	Cursor-curious	In-person	Singapore	Singapore	480
+C_59	1	26/07/2025	Hackathon	10	Hackthon	In-person	Addis Ababa	Ethiopia	149
+C_60	1	26/07/2025	Meetup	4	Cursor-curious	In-person	Chengdu	China	597
+C_61	1	26/07/2025	Meetup	3	Cursor-curious	In-person	Surabaya	Indonesia	46
+C_62	1	26/07/2025	Meetup	3	Cursor-curious	In-person	Ankara	Turkey	191
+C_63	1	26/07/2025	Meetup	2	Cursor-curious	In-person	Lahore	Pakistan	141
+C_64	1	26/07/2025	Meetup	4	Cursor-curious	In-person	Dubai	UAE	90
+C_65	1	26/07/2025	Meetup	4	Cursor-curious	In-person	Bolivia	Bolivia	78
+C_66	1	27/07/2025	Meetup	3	Cursor-curious	In-person	Tel Aviv	Israel	278
+C_67	1	27/07/2025	Hackathon	6	Hackthon	In-person	Toronto	Canada	25
+C_68	1	28/07/2025	Meetup	2	Cursor-curious	Virtual	Houston	USA	31
+C_69	1	29/07/2025	Meetup	2	Cursor-curious	In-person	Denver	Usa	44
+C_70	1	30/07/2025	Meetup	2	Cursor-curious	In-person	Riyadh	Saudi Arabia	25
+C_71	1	31/07/2025	Meetup	2	Cursor-curious	In-person	Kuala Lumpur	Malaysia	170
+C_72	1	31/07/2025	Meetup	2	Cursor-curious	In-person	Ciudad de Mexico	Mexico	155
+C_73	1	1/08/2025	Meetup	3	Cursor-curious	In-person	Da Nang	Vietnam	25
+C_74	1	1/08/2025	Meetup	2	Cursor-curious	In-person	Jakarta	Indonesia	109
+C_75	1	2/08/2025	Meetup	3	Cursor-curious	In-person	Kenya	Kenya	147
+C_76	1	2/08/2025	Meetup	4	Cursor-curious	In-person	Surabaya	Indonesia	8
+C_77	1	2/08/2025	Meetup	3	Cursor-curious	In-person	Bucharest	Romania	93
+C_78	1	2/08/2025	Meetup	2	Cursor-curious	In-person	Kampala	Uganda	125
+C_79	1	2/08/2025	Meetup	3	Cursor-curious	In-person	Abu Dhabi	UAE	96
+C_80	1	2/08/2025	Meetup	1	Ambassador Social	Virtual	San Francisco	USA	30
+C_81	1	5/08/2025	Meetup	2	Cursor-curious	In-person	Khobar	UAE	25
+C_82	1	6/08/2025	Meetup	4	Cursor-curious	In-person	Bangkok	Thailand	166
+C_83	1	6/08/2025	Meetup	2	Cursor-curious	In-person	Santiago	Australia	136
+C_84	1	8/08/2025	Meetup	3	Cursor-curious	In-person	Perth	Australia	91
+C_85	1	8/08/2025	Live Competition	3	Competition	In-person	Addis Ababa	Ethiopia	38
+C_86	1	9/08/2025	Meetup	4	Cursor-curious	In-person	Nanjing	China	221
+C_87	1	9/08/2025	Meetup	4	Cursor-curious	In-person	Tangerang	Indonesia	111
+C_88	1	12/08/2025	Meetup	3	Cursor-curious	In-person	San Salvador	El Salvador	181
+C_89	1	14/08/2025	Hackathon	3	Hack	In-person	Tallinn	Estonia	85
+C_90	1	14/08/2025	Meetup	2	Cursor-curious	In-person	Oslo	Norway	179
+C_91	1	14/08/2025	Meetup	2	Cursor-curious	In-person	Philadelphia	USA	93
+C_92	1	14/08/2025	Meetup	2	Cursor-curious	In-person	Ottawa	Canada	25
+C_93	1	16/08/2025	Meetup	4	Cursor-curious	In-person	Shanghai	China	510
+C_94	1	16/08/2025	Meetup	3	Cursor-curious	In-person	Medellin	Colombia	85
+C_95	1	17/08/2025	Meetup	2	Cursor-curious	In-person	Karachi	Pakistan	224
+C_96	1	18/08/2025	Meetup	2	Designers	In-person	Toronto	Canada	25
+C_97	1	20/08/2025	Meetup	3	Cursor-curious	In-person	Rio de Janeiro	Brazil	84
+C_98	1	21/08/2025	Meetup	2	Cursor-curious	In-person	Hamburg	Germany	124
+C_99	1	23/08/2025	Meetup	2	Cursor-curious	In-person	Ankara	Turkey	272
+C_100	1	23/08/2025	Meetup	1	Cursor-curious	In-person	Tanzania	Tanzania	31
+C_101	1	23/08/2025	Workshop	2	Workshop	Virtual	San Salvador	El Salvador	62
+C_102	1	23/08/2025	Cafe	3	Coffe	In-person	Bolivia	Bolivia	60
+C_103	1	23/08/2025	Hackathon	3	Hack Day	In-person	San Diego	USA	25
+C_104	1	23/08/2025	Meetup	4	Cursor-curious	In-person	Ghana	Ghana	25
+C_105	1	26/08/2025	Workshop	3	Prompt Design	In-person	Cartago	Colombia	30
+C_106	1	26/08/2025	Hackathon	2	Hackathon	In-person	Berlin	Germany	100
+C_107	1	27/08/2025	Webinar	1	Building Beautiful Interfaces	Virtual	virtual	virtual	89
+C_108	1	28/08/2025	Meetup	2	Cursor-curious	In-person	Houston	USA	79
+C_109	1	29/08/2025	Hackathon	6	Cursor-curious	In-person	Beijing	China	153
+C_110	1	30/08/2025	Hack Night 	4	Hack	In-person	Entebbe	Uganda	34
+C_111	1	30/08/2025	Meetup	4	Cursor-curious	In-person	Guatemala	Guatemala	65
+C_112	1	3/09/2025	Meetup	2	Vide Coding	In-person	Pittsburgh	USA	60
+C_113	1	3/09/2025	Meetup	2	Cursor Intro 	In-person	Montreal	Canada	200
+C_114	1	3/09/2025	Workshop	2	Use Cursor	In-person	Halifax	Canada	87
+C_115	1	3/09/2025	Meetup	2	Use Cursor	In-person	Montevideo	Uruguay	200
+C_116	1	4/09/2025	Meetup	4	Use Cursor	In-person	Tallinn	Estonia	10
+C_117	1	5/09/2025	Meetup	2	Use Cursor	In-person	Los Angeles	USA	50
+C_118	1	6/09/2025	Meetup	2	Use Cursor	In-person	Pelotas	Brazil	10
+C_119	1	9/09/2025	Meetup	2	Use Cursor	In-person	Houston	USA	67
+C_120	1	10/09/2025	Meetup	2	Use Cursor	In-person	Sydney	Australia	145
+C_121	1	10/09/2025	Meetup	2	Use Cursor	In-person	London	United Kingdom	117
+C_122	1	11/09/2025	Meetup	2	Use Cursor	In-person	Denmark	Denmark	55
+C_123	1	12/09/2025	Hack	4	Use Cursor	In-person	Vilnius	Lithuania	5
+C_124	1	12/09/2025	Meetup	2	Use Cursor	In-person	Ottawa	Canada	10
+C_125	1	13/09/2025	Workshop	3	Use Cursor	In-person	Vancouver	Canada	10
+C_126	1	13/09/2025	Meetup	2	Use Cursor	In-person	Kenya	Kenya	59
+C_127	1	13/09/2025	Meetup	2	Use Cursor	In-person	Wuhan	China	200
+C_128	1	14/09/2025	Workshop	2	Vide Coding	In-person	Shanghai	China	29
+C_129	1	15/09/2025	Meetup	2	Use Cursor	In-person	Haifa	Israel	200
+C_130	1	15/09/2025	Meetup	2	Use Cursor	In-person	Paris	France	10
+C_131	1	15/09/2025	Cafe	5	Use Cursor	In-person	San Francisco	USA	40
+C_132	1	16/09/2025	Meetup	2	Use Cursor	In-person	Milan	Italy	10
+C_133	1	17/09/2025	Meetup	2	Use Cursor	In-person	Philadelphia	USA	74
+C_134	1	19/09/2025	Meetup	2	Use Cursor	In-person	Fukuoka	Japan	10
+C_135	1	20/09/2025	Workshop	2	Use Cursor	In-person	Bolivia	Bolivia	116
+C_136	1	20/09/2025	Meetup	2	Use Cursor	In-person	Arequipa	Peru	36
+C_137	1	20/09/2025	Meetup	2	Use Cursor	In-person	Cusco	Peru	58
+C_138	1	20/09/2025	Meetup	2	Use Cursor	In-person	Lima	Peru	194
+C_139	1	20/09/2025	Hackathon	4	Use Cursor	In-person	Kenya	Kenya	27
+C_140	1	20/09/2025	Hackathon	4	Use Cursor	In-person	Tbilisi	Georgia	21
+C_141	1	20/09/2025	Meetup	2	Use Cursor	In-person	Xian	China	200
+C_142	1	20/09/2025	Meetup	2	Use Cursor	In-person	ChangSha	China	85
+C_143	1	20/09/2025	Meetup	2	Use Cursor	In-person	Chennai	India	10
+C_144	1	20/09/2025	Cafe	4	Use Cursor	In-person	Karachi	Pakistan	164
+C_145	1	24/09/2025	Meetup	2	Use Cursor	In-person	Florence	Italy	60
+C_146	1	25/09/2025	Workshop	3	Use Cursor	In-person	Zarzal	Colombia	35
+C_147	1	26/09/2025	Hackathon	4	Use Cursor	In-person	Victoria	Canada	94
+C_148	1	26/09/2025	Workshop	2	Code Fun	In-person	Shanghai	China	20
+C_149	1	27/09/2025	Workshop	2	Use Cursor	Virtual	Togo	Togo	47
+C_150	1	27/09/2025	Meetup	2	Use Cursor	In-person	Xiamen	China	200
+C_151	1	27/09/2025	Meetup	2	Use Cursor	In-person	Pune	India	76
+C_152	1	27/09/2025	Meetup	3	Use Cursor	In-person	Delhi	India	166
+C_153	1	28/09/2025	Hackathon	5	Use Cursor	In-person	Tallinn	Estonia	10
+C_154	1	28/09/2025	Meetup	3	Use Cursor	In-person	Tanta	Egypt	10
+C_155	1	29/09/2025	Meetup	3	Use Cursor	In-person	Bekasi	Indonesia	10
+C_156	1	1/10/2025	Meetup	2	IA	In-person	Bogota	Colombia	50
+C_157	1	3/10/2025	Hackathon	4	Use Cursor	In-person	Denver	Usa	60
+C_158	1	3/10/2025	Hackathon	4	Use Cursor	In-person	Peru	Peru	20
+C_159	1	4/10/2025	Hack	4	Use Cursor	In-person	San Salvador	El Salvador	36
+C_160	1	4/10/2025	Hack	4	Use Cursor	In-person	Halifax	Canada	65
+C_161	1	4/10/2025	Meetup	2	Use Cursor	In-person	Astana	Kazakhstan	10
+C_162	1	4/10/2025	Cafe	4	Use Cursor	In-person	Islamabad	Pakistan	195
+C_163	1	5/10/2025	Meetup	2	Use Cursor	In-person	Almaty	Kazakhstan	10
+C_164	1	10/10/2025	Workshop	2	Use Cursor	In-person	Tokyo	Japan	100
+C_165	1	10/10/2025	Workshop	2	Use Cursor	In-person	Kyiv	Ukraine	13
+C_166	1	10/10/2025	Cafe	2	Use Cursor	In-person	San Salvador	El Salvador	100
+C_167	1	10/10/2025	Hackathon	2	Use Cursor	In-person	Surabaya	Indonesia	70
+C_168	1	11/10/2025	Meetup	2	Use Cursor	In-person	Philippines	Philippines	126
+C_169	1	11/10/2025	Meetup	2	Use Cursor	In-person	Chiang Mai	Thailand	142
+C_170	1	11/10/2025	Cafe	2	Use Cursor	In-person	Peru	Peru	10
+C_171	1	13/10/2025	Cafe	3	Use Cursor	In-person	Bekasi	Indonesia	10
+C_172	1	14/10/2025	Meetup	2	Use Cursor	In-person	Denmark	Denmark	52
+C_173	1	14/10/2025	Meetup	2	Use Cursor	In-person	Toronto	Canada	65
+C_174	1	15/10/2025	Webinar	1	Building Beautiful Interfaces	Virtual	USA	USA	175
+C_175	1	16/10/2025	Livestream	1	Use Cursor	Virtual	Seattle	USA	38
+C_176	1	16/10/2025	Meetup	2	Use Cursor	In-person	Seattle	usa	95
+C_177	1	16/10/2025	Meetup	2	Use Cursor	In-person	Manta	Ecuador	60
+C_178	1	16/10/2025	Meetup	2	Use Cursor	In-person	Budapest	Hungary	77
+C_179	1	17/10/2025	Hackathon	4	Use Cursor	In-person	Singapore	Singapore	500
+C_180	1	17/10/2025	Meetup	2	Use Cursor	In-person	Ottawa	Canada	10
+C_181	1	17/10/2025	Cafe	3	Use Cursor	In-person	Bolivia	Bolivia	63
+C_182	1	18/10/2025	Hackathon	2	Use Cursor	In-person	Bucharest	Romania	70
+C_183	1	18/10/2025	Meetup	2	Fintech	In-person	Kenya	Kenya	79
+C_184	1	18/10/2025	Cafe	6	Use Cursor	In-person	Addis Ababa	Ethiopia	73
+C_185	1	20/10/2025	Meetup	2	Use Cursor	In-person	Warsaw	Poland	175
+C_186	1	20/10/2025	Cafe	5	Use Cursor	In-person	Tallinn	Estonia	10
+C_187	1	21/10/2025	Cafe	8	Use Cursor	In-person	New York	USA	50
+C_188	1	21/10/2025	Meetup	2	Use Cursor	In-person	Oslo	Norway	101
+C_189	1	22/10/2025	Meetup	2	Use Cursor	In-person	Cairo	Egypt	10
+C_190	1	23/10/2025	Meetup	1	Use Cursor	Virtual	Milan	Italy	0
+C_191	1	24/10/2025	Meetup	2	Use Cursor	In-person	Seoul	South Korea	10
+C_192	1	25/10/2025	Meetup	2	Use Cursor	In-person	Hong Kong	China	10
+C_193	1	25/10/2025	Hackathon	4	Use Cursor	In-person	Kisumu	Kenya	36
+C_194	1	25/10/2025	Hackathon	4	Use Cursor	In-person	Ankara	Turkey	14
+C_195	1	25/10/2025	Hackathon	4	Use Cursor	In-person	Abu Dhabi	UAE	96
+C_196	1	25/10/2025	Cafe	5	Use Cursor	In-person	Vancouver	Canada	234
+C_197	1	26/10/2025	Meetup	2	Use Cursor	In-person	Tel Aviv	Israel	292
+C_198	1	28/10/2025	Cafe	5	Use Cursor	In-person	Sydney	Australia	212
+C_199	1	28/10/2025	Meetup	3	Use Cursor	In-person	Belo Horizonte	Brazil	46
+C_200	1	29/10/2025	Meetup	2	Use Cursor	In-person	Tokyo	Japan	500
+C_201	1	29/10/2025	Cafe	4	Use Cursor	In-person	Guadalajara	Mexico	90
+C_202	1	30/10/2025	Meetup	2	Use Cursor	In-person	Perth	Australia	50
+C_203	1	1/11/2025	Hackathon	4	Use Cursor	In-person	Bahir Dar	Ethiopia	48
+C_204	1	1/11/2025	Meetup	2	Use Cursor	In-person	Morocco	Morocco	10
+C_205	1	1/11/2025	Meetup	2	Use Cursor	In-person	Berlin	Germany	16
+C_206	1	3/11/2025	Hack	2	Use Cursor	In-person	London	United Kingdom	68
+C_207	1	4/11/2025	Meetup	2	Use Cursor	In-person	Munich	Germany	85
+C_208	1	4/11/2025	Workshop	2	Use Cursor	In-person	Los Angeles	USA	120
+C_209	1	5/11/2025	Cafe	4	Use Cursor	In-person	Montreal	Canada	277
+C_210	1	6/11/2025	Meetup	2	Use Cursor	In-person	Tallinn	Estonia	10
+C_211	1	6/11/2025	Workshop	2	Use Cursor	In-person	Sophia Antipolis	France	35
+C_212	1	7/11/2025	Workshop	2	Use Cursor	In-person	San Salvador	El Salvador	85
+C_213	1	7/11/2025	Meetup	2	Use Cursor	In-person	Chicago	USA	107
+C_214	1	7/11/2025	Cafe	6	Use Cursor	In-person	Chiang Mai	Thailand	104
+C_215	1	8/11/2025	Hackathon	3	Use Cursor	In-person	Kampala	Uganda	79
+C_216	1	8/11/2025	Meetup	2	Use Cursor	In-person	Arequipa	Peru	79
+C_217	1	8/11/2025	Cafe	5	Use Cursor	In-person	San Salvador	El Salvador	109
+C_218	1	11/11/2025	Meetup	2	Use Cursor	In-person	Lisbon	Portugal	10
+C_219	1	12/11/2025	Meetup	2	Use Cursor	In-person	Tlaxcala	Mexico	144
+C_220	1	13/11/2025	Meetup	2	Use Cursor	In-person	Sydney	Australia	155
+C_221	1	13/11/2025	Meetup	2	Use Cursor	In-person	Pakistan at GIKI	Pakistan	94
+C_222	1	14/11/2025	Workshop	2	Use Cursor	In-person	Lahore	Pakistan	62
+C_223	1	14/11/2025	Hackathon	3	Use Cursor	In-person	Madrid	Spain	53
+C_224	1	14/11/2025	Meetup	2	Use Cursor	In-person	Monterrey	Mexico	10
+C_225	1	15/11/2025	Meetup	2	Code	In-person	Mumbai	India	10
+C_226	1	15/11/2025	Meetup	2	Use Cursor	In-person	Kenya	Kenya	53
+C_227	1	15/11/2025	Cafe	5	Use Cursor	In-person	Lahore	Pakistan	86
+C_228	1	15/11/2025	Cafe	6	Use Cursor	In-person	Ciudad de Mexico	Mexico	30
+C_229	1	17/11/2025	Cafe	6	Use Cursor	In-person	Buenos Aires	Argentina	30
+C_230	1	17/11/2025	Meetup	2	Use Cursor	In-person	Tel Aviv	Israel	400
+C_231	1	17/11/2025	Cafe	6	Use Cursor	In-person	San Diego	USA	146
+C_232	1	18/11/2025	Meetup	2	Use Cursor	In-person	Helsinki	Finland	10
+C_233	1	19/11/2025	Meetup	2	Use Cursor	In-person	Athens	Greece	77
+C_234	1	19/11/2025	Meetup	2	Use Cursor	In-person	Hamburg	Germany	95
+C_235	1	19/11/2025	Meetup	2	Use Cursor	In-person	Buenos Aires	Argentina	154
+C_236	1	19/11/2025	Hackathon	4	Use Cursor	In-person	Bolivia	Bolivia	10
+C_237	1	19/11/2025	Meetup	2	Women in AI	In-person	San Francisco	USA	20
+C_238	1	20/11/2025	Meetup	2	Use Cursor	In-person	Cordoba	Argentina	128
+C_239	1	20/11/2025	Cafe	4	Use Cursor	In-person	Mumbai	India	20
+C_240	1	21/11/2025	Meetup	2	Use Cursor	In-person	Osaka	Japan	50
+C_241	1	21/11/2025	Meetup	2	Use Cursor	Virtual	Ghana	Ghana	30
+C_242	1	21/11/2025	Cafe	6	Use Cursor	In-person	Beijing	China	20
+C_243	1	21/11/2025	Meetup	2	Use Cursor	In-person	Bangladesh	Bangladesh	0
+C_244	1	22/11/2025	Hack	4	Use Cursor	In-person	Kenya	Kenya	29
+C_245	1	23/11/2025	Workshop	2	Use Cursor	In-person	Chiang Mai	Thailand	8
+C_246	1	24/11/2025	Meetup	2	Use Cursor	In-person	Bekasi	Indonesia	22
+C_247	1	24/11/2025	Meetup	2	Use Cursor	In-person	Miami	USA	331
+C_248	1	25/11/2025	Workshop	2	Use Cursor	In-person	Chiang Mai	Thailand	8
+C_249	1	25/11/2025	Workshop	2	Use Cursor	In-person	Copenhagen	Denmark	82
+C_250	1	26/11/2025	Meetup	2	Use Cursor	In-person	Tartu	Estonia	10
+C_251	1	27/11/2025	Cafe	5	Use Cursor	In-person	Sao Paulo	Brazil	30
+C_252	1	27/11/2025	Meetup	2	Use Cursor	In-person	Quito	Ecuador	75
+C_253	1	28/11/2025	Meetup	2	Use Cursor	In-person	Pakistan	Pakistan	20
+C_254	1	28/11/2025	Workshop	2	Use Cursor	In-person	Kampala	Uganda	14
+C_255	1	29/11/2025	Hackathon	2	Use Cursor	In-person	Ho Chi Minh	Vietnam	400
+C_256	1	29/11/2025	Workshop	2	Use Cursor	In-person	Bariloche	Argentina	10
+C_257	1	30/11/2025	Cafe	6	Use Cursor	In-person	Toronto	Canada	40
+C_258	1	1/12/2025	Cafe	6	Use Cursor	In-person	Tallinn	Estonia	40
+C_259	1	2/12/2025	Meetup	2	Use Cursor	In-person	Panama	Panama	49
+C_260	1	4/12/2025	Meetup	2	Use Cursor	In-person	Amsterdam	Netherlands	20
+C_261	1	4/12/2025	Hackathon	4	Use Cursor	In-person	Madrid	Spain	25
+C_262	1	4/12/2025	Cafe	6	Use Cursor	In-person	Bangalore	India	20
+C_263	1	5/12/2025	Meetup	2	Use Cursor	In-person	Budapest	Hungary	20
+C_264	1	5/12/2025	Hackathon	5	Use Cursor	In-person	Malaysia	Malaysia	20
+C_265	1	6/12/2025	Cafe	6	Use Cursor	In-person	Bogota	Colombia	60
+C_266	1	6/12/2025	Meetup	2	Use Cursor	In-person	Rabat	Morocco	20
+C_267	1	6/12/2025	Meetup	2	Use Cursor	In-person	Lagos	Nigeria	45
+C_268	1	6/12/2025	Hackathon	6	Use Cursor	In-person	Chiang Mai	Thailand	118
+C_269	1	8/12/2025	Cafe	6	Use Cursor	In-person	Montevideo	Uruguay	100
+C_270	1	9/12/2025	Meetup	2	Buil with Cursor	In-person	London	United Kingdom	20
+C_271	1	9/12/2025	Meetup	2	Use Cursor	In-person	Malaga	Spain	38
+C_272	1	10/12/2025	Cafe	6	Use Cursor	In-person	London	United Kingdom	50
+C_273	1	10/12/2025	Meetup	2	Use Cursor	In-person	Resistencia	Argentina	100
+C_274	1	11/12/2025	Meetup	2	Use Cursor	In-person	Kenya	Kenya	108
+C_275	1	12/12/2025	Cafe	6	Use Cursor	In-person	Karachi	Pakistan	153
+C_276	1	12/12/2025	Cafe	6	Use Cursor	In-person	Bangkok	Thailand	121
+C_277	1	13/12/2025	Cafe	6	Use Cursor	In-person	Vadodara	India	173
+C_278	1	13/12/2025	cafe	6	Use Cursor	In-person	San Salvador	El Salvador	88
+C_279	1	13/12/2025	Meetup	2	Use Cursor	In-person	Mendoza	Argentina	71
+C_280	1	13/12/2025	Cafe	4	Use Cursor	In-person	Cartago	Colombia	22
+C_281	1	13/12/2025	Cafe	6	Use Cursor	In-person	Guatemala	Guatemala	37
+C_282	1	13/12/2025	Cafe	7	Use Cursor	In-person	Ankara	Turkey	116
+C_283	1	13/12/2025	Meetup	2	Use Cursor	Virtual	Surabaya	Indonesia	49
+C_284	1	14/12/2025	Cafe	6	Use Cursor	In-person	Victoria	Canada	64
+C_285	1	17/12/2025	Workshop	2	Use Cursor	In-person	Sydney	Australia	141
+C_286	1	17/12/2025	Meetup	2	Use Cursor	In-person	Tandil	Argentina	57
+C_287	1	18/12/2025	Meetup	2	Use Cursor	In-person	Tallinn	Estonia	20
+C_288	1	19/12/2025	Cafe	6	Use Cursor	In-person	Shanghai	China	137
+C_289	1	19/12/2025	Meetup	2	Use Cursor	In-person	Ottawa	Canada	20
+C_290	1	19/12/2025	Meetup	2	Use Cursor	In-person	Valdivia	Chile	20
+C_291	1	19/12/2025	Cafe	4	Use Cursor	In-person	Pereira	Colombia	42
+C_292	1	19/12/2025	Meetup	2	Use Cursor	In-person	Puerto Madryn	Argentina	15
+C_293	1	20/12/2025	Meetup	2	Use Cursor	In-person	Lima	Peru	75
+C_294	1	20/12/2025	Meetup	2	Use Cursor	In-person	Jakarta	Indonesia	373
+C_295	1	20/12/2025	Meetup	2	Use Cursor	In-person	Istanbul	Turkey	122
+C_296	1	20/12/2025	Meetup	2	Use Cursor	In-person	Morocco	Morocco	20
+C_297	1	21/12/2025	Cafe	6	Use Cursor	In-person	Cairo	Egypt	116
+C_298	1	21/12/2025	Cafe	6	Use Cursor	In-person	Kathmandu	Nepal	20
+C_299	1	23/12/2025	Cafe	6	Use Cursor	In-person	Almaty	Kazakhstan	20
+C_300	1	24/12/2025	Meetup	2	Use Cursor	In-person	Novi Sad	Serbia	187
+C_301	1	25/12/2025	Workshop	2	Use Cursor	In-person	Riyadh	Saudi Arabia	20

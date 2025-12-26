@@ -1,0 +1,3508 @@
+[
+    {
+        "city": "Abu Dhabi",
+        "country": "UAE",
+        "lat": 24.4565693,
+        "lng": 54.33751,
+        "total_registered": 192,
+        "events": [
+            {
+                "id": "C_79",
+                "event": "Meetup",
+                "date": "2/08/2025",
+                "registered": 96,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_195",
+                "event": "Hackathon",
+                "date": "25/10/2025",
+                "registered": 96,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Addis Ababa",
+        "country": "Ethiopia",
+        "lat": 9.0358287,
+        "lng": 38.7524127,
+        "total_registered": 260,
+        "events": [
+            {
+                "id": "C_59",
+                "event": "Hackathon",
+                "date": "26/07/2025",
+                "registered": 149,
+                "topics": "Hackthon"
+            },
+            {
+                "id": "C_85",
+                "event": "Live Competition",
+                "date": "8/08/2025",
+                "registered": 38,
+                "topics": "Competition"
+            },
+            {
+                "id": "C_184",
+                "event": "Cafe",
+                "date": "18/10/2025",
+                "registered": 73,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Almaty",
+        "country": "Kazakhstan",
+        "lat": 43.2363924,
+        "lng": 76.9457275,
+        "total_registered": 20,
+        "events": [
+            {
+                "id": "C_299",
+                "event": "Cafe",
+                "date": "23/12/2025",
+                "registered": 20,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "lat": 52.3730796,
+        "lng": 4.8924534,
+        "total_registered": 45,
+        "events": [
+            {
+                "id": "C_53",
+                "event": "Meetup",
+                "date": "16/07/2025",
+                "registered": 25,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_260",
+                "event": "Meetup",
+                "date": "4/12/2025",
+                "registered": 20,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Ankara",
+        "country": "Turkey",
+        "lat": 39.9207759,
+        "lng": 32.8540497,
+        "total_registered": 593,
+        "events": [
+            {
+                "id": "C_62",
+                "event": "Meetup",
+                "date": "26/07/2025",
+                "registered": 191,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_99",
+                "event": "Meetup",
+                "date": "23/08/2025",
+                "registered": 272,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_194",
+                "event": "Hackathon",
+                "date": "25/10/2025",
+                "registered": 14,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_282",
+                "event": "Cafe",
+                "date": "13/12/2025",
+                "registered": 116,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Arequipa",
+        "country": "Peru",
+        "lat": -16.3988667,
+        "lng": -71.5369607,
+        "total_registered": 115,
+        "events": [
+            {
+                "id": "C_136",
+                "event": "Meetup",
+                "date": "20/09/2025",
+                "registered": 36,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_216",
+                "event": "Meetup",
+                "date": "8/11/2025",
+                "registered": 79,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Astana",
+        "country": "Kazakhstan",
+        "lat": 51.1282205,
+        "lng": 71.4306682,
+        "total_registered": 10,
+        "events": [
+            {
+                "id": "C_161",
+                "event": "Meetup",
+                "date": "4/10/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Athens",
+        "country": "Greece",
+        "lat": 37.9755648,
+        "lng": 23.7348324,
+        "total_registered": 132,
+        "events": [
+            {
+                "id": "C_28",
+                "event": "Meetup",
+                "date": "19/06/2025",
+                "registered": 25,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_52",
+                "event": "Hackathon",
+                "date": "16/07/2025",
+                "registered": 30,
+                "topics": "Hack Night"
+            },
+            {
+                "id": "C_233",
+                "event": "Meetup",
+                "date": "19/11/2025",
+                "registered": 77,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Bahir Dar",
+        "country": "Ethiopia",
+        "lat": 11.5949663,
+        "lng": 37.3882251,
+        "total_registered": 48,
+        "events": [
+            {
+                "id": "C_203",
+                "event": "Hackathon",
+                "date": "1/11/2025",
+                "registered": 48,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Bangalore",
+        "country": "India",
+        "lat": 12.9767936,
+        "lng": 77.590082,
+        "total_registered": 20,
+        "events": [
+            {
+                "id": "C_262",
+                "event": "Cafe",
+                "date": "4/12/2025",
+                "registered": 20,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Bangkok",
+        "country": "Thailand",
+        "lat": 13.7524938,
+        "lng": 100.4935089,
+        "total_registered": 440,
+        "events": [
+            {
+                "id": "C_14",
+                "event": "Meetup",
+                "date": "29/05/2025",
+                "registered": 153,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_82",
+                "event": "Meetup",
+                "date": "6/08/2025",
+                "registered": 166,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_276",
+                "event": "Cafe",
+                "date": "12/12/2025",
+                "registered": 121,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Bangladesh",
+        "country": "Bangladesh",
+        "lat": 24.4769288,
+        "lng": 90.2934413,
+        "total_registered": 0,
+        "events": [
+            {
+                "id": "C_243",
+                "event": "Meetup",
+                "date": "21/11/2025",
+                "registered": 0,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Barcelona",
+        "country": "Spain",
+        "lat": 41.3825802,
+        "lng": 2.177073,
+        "total_registered": 220,
+        "events": [
+            {
+                "id": "C_6",
+                "event": "Meetup",
+                "date": "15/05/2025",
+                "registered": 220,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Bariloche",
+        "country": "Argentina",
+        "lat": -41.1334781,
+        "lng": -71.3101474,
+        "total_registered": 10,
+        "events": [
+            {
+                "id": "C_256",
+                "event": "Workshop",
+                "date": "29/11/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Beijing",
+        "country": "China",
+        "lat": 40.190632,
+        "lng": 116.412144,
+        "total_registered": 648,
+        "events": [
+            {
+                "id": "C_36",
+                "event": "Meetup",
+                "date": "28/06/2025",
+                "registered": 475,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_109",
+                "event": "Hackathon",
+                "date": "29/08/2025",
+                "registered": 153,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_242",
+                "event": "Cafe",
+                "date": "21/11/2025",
+                "registered": 20,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Bekasi",
+        "country": "Indonesia",
+        "lat": -6.2349858,
+        "lng": 106.9945444,
+        "total_registered": 42,
+        "events": [
+            {
+                "id": "C_155",
+                "event": "Meetup",
+                "date": "29/09/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_171",
+                "event": "Cafe",
+                "date": "13/10/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_246",
+                "event": "Meetup",
+                "date": "24/11/2025",
+                "registered": 22,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Belo Horizonte",
+        "country": "Brazil",
+        "lat": -19.9227318,
+        "lng": -43.9450948,
+        "total_registered": 113,
+        "events": [
+            {
+                "id": "C_32",
+                "event": "Meetup",
+                "date": "24/06/2025",
+                "registered": 67,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_199",
+                "event": "Meetup",
+                "date": "28/10/2025",
+                "registered": 46,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Bengaluru",
+        "country": "India",
+        "lat": 12.9767936,
+        "lng": 77.590082,
+        "total_registered": 25,
+        "events": [
+            {
+                "id": "C_8",
+                "event": "Meetup",
+                "date": "22/05/2025",
+                "registered": 25,
+                "topics": "Diferente temas"
+            }
+        ]
+    },
+    {
+        "city": "Berlin",
+        "country": "Germany",
+        "lat": 52.5173885,
+        "lng": 13.3951309,
+        "total_registered": 41,
+        "events": [
+            {
+                "id": "C_1",
+                "event": "Meetup",
+                "date": "6/05/2025",
+                "registered": 25,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_205",
+                "event": "Meetup",
+                "date": "1/11/2025",
+                "registered": 16,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Bogota",
+        "country": "Colombia",
+        "lat": 4.6533817,
+        "lng": -74.0836331,
+        "total_registered": 208,
+        "events": [
+            {
+                "id": "C_11",
+                "event": "Meetup",
+                "date": "27/05/2025",
+                "registered": 98,
+                "topics": "Vibe Coding"
+            },
+            {
+                "id": "C_156",
+                "event": "Meetup",
+                "date": "1/10/2025",
+                "registered": 50,
+                "topics": "IA"
+            },
+            {
+                "id": "C_265",
+                "event": "Cafe",
+                "date": "6/12/2025",
+                "registered": 60,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Bolivia",
+        "country": "Bolivia",
+        "lat": -17.0568696,
+        "lng": -64.9912286,
+        "total_registered": 416,
+        "events": [
+            {
+                "id": "C_56",
+                "event": "Meetup",
+                "date": "19/07/2025",
+                "registered": 89,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_65",
+                "event": "Meetup",
+                "date": "26/07/2025",
+                "registered": 78,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_102",
+                "event": "Cafe",
+                "date": "23/08/2025",
+                "registered": 60,
+                "topics": "Coffe"
+            },
+            {
+                "id": "C_135",
+                "event": "Workshop",
+                "date": "20/09/2025",
+                "registered": 116,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_181",
+                "event": "Cafe",
+                "date": "17/10/2025",
+                "registered": 63,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_236",
+                "event": "Hackathon",
+                "date": "19/11/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Boston",
+        "country": "USA",
+        "lat": 42.3588336,
+        "lng": -71.0578303,
+        "total_registered": 78,
+        "events": [
+            {
+                "id": "C_54",
+                "event": "Meetup",
+                "date": "17/07/2025",
+                "registered": 78,
+                "topics": "Cursor-curious"
+            }
+        ]
+    },
+    {
+        "city": "Bucharest",
+        "country": "Romania",
+        "lat": 44.4361414,
+        "lng": 26.102684,
+        "total_registered": 163,
+        "events": [
+            {
+                "id": "C_77",
+                "event": "Meetup",
+                "date": "2/08/2025",
+                "registered": 93,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_182",
+                "event": "Hackathon",
+                "date": "18/10/2025",
+                "registered": 70,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Budapest",
+        "country": "Hungary",
+        "lat": 47.4813896,
+        "lng": 19.1460941,
+        "total_registered": 97,
+        "events": [
+            {
+                "id": "C_178",
+                "event": "Meetup",
+                "date": "16/10/2025",
+                "registered": 77,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_263",
+                "event": "Meetup",
+                "date": "5/12/2025",
+                "registered": 20,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Buenos Aires",
+        "country": "Argentina",
+        "lat": -34.6095579,
+        "lng": -58.3887904,
+        "total_registered": 324,
+        "events": [
+            {
+                "id": "C_48",
+                "event": "Meetup",
+                "date": "10/07/2025",
+                "registered": 140,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_229",
+                "event": "Cafe",
+                "date": "17/11/2025",
+                "registered": 30,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_235",
+                "event": "Meetup",
+                "date": "19/11/2025",
+                "registered": 154,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Cairo",
+        "country": "Egypt",
+        "lat": 30.0443879,
+        "lng": 31.2357257,
+        "total_registered": 126,
+        "events": [
+            {
+                "id": "C_189",
+                "event": "Meetup",
+                "date": "22/10/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_297",
+                "event": "Cafe",
+                "date": "21/12/2025",
+                "registered": 116,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Cartago",
+        "country": "Colombia",
+        "lat": 4.7106592,
+        "lng": -75.9323875,
+        "total_registered": 52,
+        "events": [
+            {
+                "id": "C_105",
+                "event": "Workshop",
+                "date": "26/08/2025",
+                "registered": 30,
+                "topics": "Prompt Design"
+            },
+            {
+                "id": "C_280",
+                "event": "Cafe",
+                "date": "13/12/2025",
+                "registered": 22,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "ChangSha",
+        "country": "China",
+        "lat": 28.1450774,
+        "lng": 113.2384362,
+        "total_registered": 85,
+        "events": [
+            {
+                "id": "C_142",
+                "event": "Meetup",
+                "date": "20/09/2025",
+                "registered": 85,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Chengdu",
+        "country": "China",
+        "lat": 30.659867,
+        "lng": 104.063315,
+        "total_registered": 597,
+        "events": [
+            {
+                "id": "C_60",
+                "event": "Meetup",
+                "date": "26/07/2025",
+                "registered": 597,
+                "topics": "Cursor-curious"
+            }
+        ]
+    },
+    {
+        "city": "Chennai",
+        "country": "India",
+        "lat": 13.0836939,
+        "lng": 80.270186,
+        "total_registered": 10,
+        "events": [
+            {
+                "id": "C_143",
+                "event": "Meetup",
+                "date": "20/09/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Chiang Mai",
+        "country": "Thailand",
+        "lat": 18.7882778,
+        "lng": 98.9858802,
+        "total_registered": 380,
+        "events": [
+            {
+                "id": "C_169",
+                "event": "Meetup",
+                "date": "11/10/2025",
+                "registered": 142,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_214",
+                "event": "Cafe",
+                "date": "7/11/2025",
+                "registered": 104,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_245",
+                "event": "Workshop",
+                "date": "23/11/2025",
+                "registered": 8,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_248",
+                "event": "Workshop",
+                "date": "25/11/2025",
+                "registered": 8,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_268",
+                "event": "Hackathon",
+                "date": "6/12/2025",
+                "registered": 118,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Chicago",
+        "country": "USA",
+        "lat": 41.8755616,
+        "lng": -87.6244212,
+        "total_registered": 171,
+        "events": [
+            {
+                "id": "C_50",
+                "event": "Meetup",
+                "date": "11/07/2025",
+                "registered": 64,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_213",
+                "event": "Meetup",
+                "date": "7/11/2025",
+                "registered": 107,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Ciudad de Mexico",
+        "country": "Mexico",
+        "lat": 19.4326,
+        "lng": -99.1332,
+        "total_registered": 185,
+        "events": [
+            {
+                "id": "C_72",
+                "event": "Meetup",
+                "date": "31/07/2025",
+                "registered": 155,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_228",
+                "event": "Cafe",
+                "date": "15/11/2025",
+                "registered": 30,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Copenhagen",
+        "country": "Denmark",
+        "lat": 55.6867243,
+        "lng": 12.5700724,
+        "total_registered": 168,
+        "events": [
+            {
+                "id": "C_39",
+                "event": "Meetup",
+                "date": "3/07/2025",
+                "registered": 86,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_249",
+                "event": "Workshop",
+                "date": "25/11/2025",
+                "registered": 82,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Cordoba",
+        "country": "Argentina",
+        "lat": -31.4166867,
+        "lng": -64.1834193,
+        "total_registered": 128,
+        "events": [
+            {
+                "id": "C_238",
+                "event": "Meetup",
+                "date": "20/11/2025",
+                "registered": 128,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Cusco",
+        "country": "Peru",
+        "lat": -13.5170887,
+        "lng": -71.9785356,
+        "total_registered": 58,
+        "events": [
+            {
+                "id": "C_137",
+                "event": "Meetup",
+                "date": "20/09/2025",
+                "registered": 58,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "lat": 16.068,
+        "lng": 108.212,
+        "total_registered": 25,
+        "events": [
+            {
+                "id": "C_73",
+                "event": "Meetup",
+                "date": "1/08/2025",
+                "registered": 25,
+                "topics": "Cursor-curious"
+            }
+        ]
+    },
+    {
+        "city": "Delhi",
+        "country": "India",
+        "lat": 28.6138954,
+        "lng": 77.2090057,
+        "total_registered": 166,
+        "events": [
+            {
+                "id": "C_152",
+                "event": "Meetup",
+                "date": "27/09/2025",
+                "registered": 166,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Denmark",
+        "country": "Denmark",
+        "lat": 55.670249,
+        "lng": 10.3333283,
+        "total_registered": 107,
+        "events": [
+            {
+                "id": "C_122",
+                "event": "Meetup",
+                "date": "11/09/2025",
+                "registered": 55,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_172",
+                "event": "Meetup",
+                "date": "14/10/2025",
+                "registered": 52,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Denver",
+        "country": "Usa",
+        "lat": 39.7392364,
+        "lng": -104.984862,
+        "total_registered": 104,
+        "events": [
+            {
+                "id": "C_69",
+                "event": "Meetup",
+                "date": "29/07/2025",
+                "registered": 44,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_157",
+                "event": "Hackathon",
+                "date": "3/10/2025",
+                "registered": 60,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Dubai",
+        "country": "UAE",
+        "lat": 25.1738662,
+        "lng": 55.2187829,
+        "total_registered": 90,
+        "events": [
+            {
+                "id": "C_64",
+                "event": "Meetup",
+                "date": "26/07/2025",
+                "registered": 90,
+                "topics": "Cursor-curious"
+            }
+        ]
+    },
+    {
+        "city": "Entebbe",
+        "country": "Uganda",
+        "lat": 0.0611715,
+        "lng": 32.4698564,
+        "total_registered": 34,
+        "events": [
+            {
+                "id": "C_110",
+                "event": "Hack Night ",
+                "date": "30/08/2025",
+                "registered": 34,
+                "topics": "Hack"
+            }
+        ]
+    },
+    {
+        "city": "Florence",
+        "country": "Italy",
+        "lat": 43.7697955,
+        "lng": 11.2556404,
+        "total_registered": 138,
+        "events": [
+            {
+                "id": "C_15",
+                "event": "Meetup",
+                "date": "4/06/2025",
+                "registered": 78,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_145",
+                "event": "Meetup",
+                "date": "24/09/2025",
+                "registered": 60,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Fukuoka",
+        "country": "Japan",
+        "lat": 33.5902,
+        "lng": 130.4017,
+        "total_registered": 10,
+        "events": [
+            {
+                "id": "C_134",
+                "event": "Meetup",
+                "date": "19/09/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Ghana",
+        "country": "Ghana",
+        "lat": 5.6037,
+        "lng": -0.187,
+        "total_registered": 55,
+        "events": [
+            {
+                "id": "C_104",
+                "event": "Meetup",
+                "date": "23/08/2025",
+                "registered": 25,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_241",
+                "event": "Meetup",
+                "date": "21/11/2025",
+                "registered": 30,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Guadalajara",
+        "country": "Mexico",
+        "lat": 20.6597,
+        "lng": -103.3496,
+        "total_registered": 90,
+        "events": [
+            {
+                "id": "C_201",
+                "event": "Cafe",
+                "date": "29/10/2025",
+                "registered": 90,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Guangzhou",
+        "country": "China",
+        "lat": 23.1301964,
+        "lng": 113.2592945,
+        "total_registered": 691,
+        "events": [
+            {
+                "id": "C_57",
+                "event": "Meetup",
+                "date": "20/07/2025",
+                "registered": 691,
+                "topics": "Cursor-curious"
+            }
+        ]
+    },
+    {
+        "city": "Guatemala",
+        "country": "Guatemala",
+        "lat": 15.5855545,
+        "lng": -90.345759,
+        "total_registered": 102,
+        "events": [
+            {
+                "id": "C_111",
+                "event": "Meetup",
+                "date": "30/08/2025",
+                "registered": 65,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_281",
+                "event": "Cafe",
+                "date": "13/12/2025",
+                "registered": 37,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Haifa",
+        "country": "Israel",
+        "lat": 32.8191218,
+        "lng": 34.9983856,
+        "total_registered": 200,
+        "events": [
+            {
+                "id": "C_129",
+                "event": "Meetup",
+                "date": "15/09/2025",
+                "registered": 200,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Halifax",
+        "country": "Canada",
+        "lat": 44.648618,
+        "lng": -63.5859487,
+        "total_registered": 287,
+        "events": [
+            {
+                "id": "C_19",
+                "event": "Meetup",
+                "date": "10/06/2025",
+                "registered": 25,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_41",
+                "event": "Meetup",
+                "date": "7/07/2025",
+                "registered": 110,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_114",
+                "event": "Workshop",
+                "date": "3/09/2025",
+                "registered": 87,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_160",
+                "event": "Hack",
+                "date": "4/10/2025",
+                "registered": 65,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Hamburg",
+        "country": "Germany",
+        "lat": 53.550341,
+        "lng": 10.000654,
+        "total_registered": 219,
+        "events": [
+            {
+                "id": "C_98",
+                "event": "Meetup",
+                "date": "21/08/2025",
+                "registered": 124,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_234",
+                "event": "Meetup",
+                "date": "19/11/2025",
+                "registered": 95,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Hangzhou",
+        "country": "China",
+        "lat": 30.2489634,
+        "lng": 120.2052342,
+        "total_registered": 627,
+        "events": [
+            {
+                "id": "C_51",
+                "event": "Meetup",
+                "date": "12/07/2025",
+                "registered": 627,
+                "topics": "Cursor-curious"
+            }
+        ]
+    },
+    {
+        "city": "Helsinki",
+        "country": "Finland",
+        "lat": 60.1666204,
+        "lng": 24.9435408,
+        "total_registered": 10,
+        "events": [
+            {
+                "id": "C_232",
+                "event": "Meetup",
+                "date": "18/11/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Ho Chi Minh",
+        "country": "Vietnam",
+        "lat": 10.7755254,
+        "lng": 106.7021047,
+        "total_registered": 623,
+        "events": [
+            {
+                "id": "C_37",
+                "event": "Meetup",
+                "date": "28/06/2025",
+                "registered": 223,
+                "topics": " experiences"
+            },
+            {
+                "id": "C_255",
+                "event": "Hackathon",
+                "date": "29/11/2025",
+                "registered": 400,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Hong Kong",
+        "country": "China",
+        "lat": 22.2792968,
+        "lng": 114.1628907,
+        "total_registered": 35,
+        "events": [
+            {
+                "id": "C_49",
+                "event": "Meetup",
+                "date": "11/07/2025",
+                "registered": 25,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_192",
+                "event": "Meetup",
+                "date": "25/10/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Houston",
+        "country": "USA",
+        "lat": 29.7589382,
+        "lng": -95.3676974,
+        "total_registered": 382,
+        "events": [
+            {
+                "id": "C_10",
+                "event": "Meetup",
+                "date": "22/05/2025",
+                "registered": 74,
+                "topics": "building community"
+            },
+            {
+                "id": "C_33",
+                "event": "Meetup",
+                "date": "24/06/2025",
+                "registered": 131,
+                "topics": "vibe coding "
+            },
+            {
+                "id": "C_68",
+                "event": "Meetup",
+                "date": "28/07/2025",
+                "registered": 31,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_108",
+                "event": "Meetup",
+                "date": "28/08/2025",
+                "registered": 79,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_119",
+                "event": "Meetup",
+                "date": "9/09/2025",
+                "registered": 67,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Islamabad",
+        "country": "Pakistan",
+        "lat": 33.6938118,
+        "lng": 73.0651511,
+        "total_registered": 195,
+        "events": [
+            {
+                "id": "C_162",
+                "event": "Cafe",
+                "date": "4/10/2025",
+                "registered": 195,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Istanbul",
+        "country": "Turkey",
+        "lat": 41.006381,
+        "lng": 28.9758715,
+        "total_registered": 236,
+        "events": [
+            {
+                "id": "C_20",
+                "event": "Meetup",
+                "date": "12/06/2025",
+                "registered": 114,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_295",
+                "event": "Meetup",
+                "date": "20/12/2025",
+                "registered": 122,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Jakarta",
+        "country": "Indonesia",
+        "lat": -6.1754049,
+        "lng": 106.827168,
+        "total_registered": 482,
+        "events": [
+            {
+                "id": "C_74",
+                "event": "Meetup",
+                "date": "1/08/2025",
+                "registered": 109,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_294",
+                "event": "Meetup",
+                "date": "20/12/2025",
+                "registered": 373,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Kampala",
+        "country": "Uganda",
+        "lat": 0.3177137,
+        "lng": 32.5813539,
+        "total_registered": 218,
+        "events": [
+            {
+                "id": "C_78",
+                "event": "Meetup",
+                "date": "2/08/2025",
+                "registered": 125,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_215",
+                "event": "Hackathon",
+                "date": "8/11/2025",
+                "registered": 79,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_254",
+                "event": "Workshop",
+                "date": "28/11/2025",
+                "registered": 14,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Karachi",
+        "country": "Pakistan",
+        "lat": 24.8546842,
+        "lng": 67.0207055,
+        "total_registered": 541,
+        "events": [
+            {
+                "id": "C_95",
+                "event": "Meetup",
+                "date": "17/08/2025",
+                "registered": 224,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_144",
+                "event": "Cafe",
+                "date": "20/09/2025",
+                "registered": 164,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_275",
+                "event": "Cafe",
+                "date": "12/12/2025",
+                "registered": 153,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Kathmandu",
+        "country": "Nepal",
+        "lat": 27.708317,
+        "lng": 85.3205817,
+        "total_registered": 20,
+        "events": [
+            {
+                "id": "C_298",
+                "event": "Cafe",
+                "date": "21/12/2025",
+                "registered": 20,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Kenya",
+        "country": "Kenya",
+        "lat": 1.4419683,
+        "lng": 38.4313975,
+        "total_registered": 502,
+        "events": [
+            {
+                "id": "C_75",
+                "event": "Meetup",
+                "date": "2/08/2025",
+                "registered": 147,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_126",
+                "event": "Meetup",
+                "date": "13/09/2025",
+                "registered": 59,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_139",
+                "event": "Hackathon",
+                "date": "20/09/2025",
+                "registered": 27,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_183",
+                "event": "Meetup",
+                "date": "18/10/2025",
+                "registered": 79,
+                "topics": "Fintech"
+            },
+            {
+                "id": "C_226",
+                "event": "Meetup",
+                "date": "15/11/2025",
+                "registered": 53,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_244",
+                "event": "Hack",
+                "date": "22/11/2025",
+                "registered": 29,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_274",
+                "event": "Meetup",
+                "date": "11/12/2025",
+                "registered": 108,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Khobar",
+        "country": "UAE",
+        "lat": 26.2827,
+        "lng": 50.2093,
+        "total_registered": 25,
+        "events": [
+            {
+                "id": "C_81",
+                "event": "Meetup",
+                "date": "5/08/2025",
+                "registered": 25,
+                "topics": "Cursor-curious"
+            }
+        ]
+    },
+    {
+        "city": "Kisumu",
+        "country": "Kenya",
+        "lat": -0.1029109,
+        "lng": 34.7541761,
+        "total_registered": 36,
+        "events": [
+            {
+                "id": "C_193",
+                "event": "Hackathon",
+                "date": "25/10/2025",
+                "registered": 36,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "lat": 3.1526589,
+        "lng": 101.7022205,
+        "total_registered": 250,
+        "events": [
+            {
+                "id": "C_3",
+                "event": "Workshop",
+                "date": "10/05/2025",
+                "registered": 80,
+                "topics": "Cursor Intro "
+            },
+            {
+                "id": "C_71",
+                "event": "Meetup",
+                "date": "31/07/2025",
+                "registered": 170,
+                "topics": "Cursor-curious"
+            }
+        ]
+    },
+    {
+        "city": "Kyiv",
+        "country": "Ukraine",
+        "lat": 50.4500336,
+        "lng": 30.5241361,
+        "total_registered": 219,
+        "events": [
+            {
+                "id": "C_45",
+                "event": "Meetup",
+                "date": "10/07/2025",
+                "registered": 206,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_165",
+                "event": "Workshop",
+                "date": "10/10/2025",
+                "registered": 13,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Lagos",
+        "country": "Nigeria",
+        "lat": 6.4550575,
+        "lng": 3.3941795,
+        "total_registered": 45,
+        "events": [
+            {
+                "id": "C_267",
+                "event": "Meetup",
+                "date": "6/12/2025",
+                "registered": 45,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Lahore",
+        "country": "Pakistan",
+        "lat": 31.5656822,
+        "lng": 74.3141829,
+        "total_registered": 289,
+        "events": [
+            {
+                "id": "C_63",
+                "event": "Meetup",
+                "date": "26/07/2025",
+                "registered": 141,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_222",
+                "event": "Workshop",
+                "date": "14/11/2025",
+                "registered": 62,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_227",
+                "event": "Cafe",
+                "date": "15/11/2025",
+                "registered": 86,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Las Vegas",
+        "country": "USA",
+        "lat": 36.1674263,
+        "lng": -115.1484131,
+        "total_registered": 80,
+        "events": [
+            {
+                "id": "C_26",
+                "event": "Meetup",
+                "date": "17/06/2025",
+                "registered": 80,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Lima",
+        "country": "Peru",
+        "lat": -12.0464,
+        "lng": -77.0428,
+        "total_registered": 269,
+        "events": [
+            {
+                "id": "C_138",
+                "event": "Meetup",
+                "date": "20/09/2025",
+                "registered": 194,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_293",
+                "event": "Meetup",
+                "date": "20/12/2025",
+                "registered": 75,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Lisbon",
+        "country": "Portugal",
+        "lat": 38.7077507,
+        "lng": -9.1365919,
+        "total_registered": 110,
+        "events": [
+            {
+                "id": "C_31",
+                "event": "Meetup",
+                "date": "24/06/2025",
+                "registered": 100,
+                "topics": "live demos"
+            },
+            {
+                "id": "C_218",
+                "event": "Meetup",
+                "date": "11/11/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "London",
+        "country": "United Kingdom",
+        "lat": 51.5074456,
+        "lng": -0.1277653,
+        "total_registered": 280,
+        "events": [
+            {
+                "id": "C_25",
+                "event": "Meetup",
+                "date": "17/06/2025",
+                "registered": 25,
+                "topics": "Vibe Coding"
+            },
+            {
+                "id": "C_121",
+                "event": "Meetup",
+                "date": "10/09/2025",
+                "registered": 117,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_206",
+                "event": "Hack",
+                "date": "3/11/2025",
+                "registered": 68,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_270",
+                "event": "Meetup",
+                "date": "9/12/2025",
+                "registered": 20,
+                "topics": "Buil with Cursor"
+            },
+            {
+                "id": "C_272",
+                "event": "Cafe",
+                "date": "10/12/2025",
+                "registered": 50,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Los Angeles",
+        "country": "USA",
+        "lat": 34.0536909,
+        "lng": -118.242766,
+        "total_registered": 170,
+        "events": [
+            {
+                "id": "C_117",
+                "event": "Meetup",
+                "date": "5/09/2025",
+                "registered": 50,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_208",
+                "event": "Workshop",
+                "date": "4/11/2025",
+                "registered": 120,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Madrid",
+        "country": "Spain",
+        "lat": 40.416782,
+        "lng": -3.703507,
+        "total_registered": 251,
+        "events": [
+            {
+                "id": "C_30",
+                "event": "Meetup",
+                "date": "24/06/2025",
+                "registered": 173,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_223",
+                "event": "Hackathon",
+                "date": "14/11/2025",
+                "registered": 53,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_261",
+                "event": "Hackathon",
+                "date": "4/12/2025",
+                "registered": 25,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Malaga",
+        "country": "Spain",
+        "lat": 36.7213028,
+        "lng": -4.4216366,
+        "total_registered": 38,
+        "events": [
+            {
+                "id": "C_271",
+                "event": "Meetup",
+                "date": "9/12/2025",
+                "registered": 38,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Malaysia",
+        "country": "Malaysia",
+        "lat": 4.5693754,
+        "lng": 102.2656823,
+        "total_registered": 20,
+        "events": [
+            {
+                "id": "C_264",
+                "event": "Hackathon",
+                "date": "5/12/2025",
+                "registered": 20,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Manta",
+        "country": "Ecuador",
+        "lat": -1.0320064,
+        "lng": -80.8169311,
+        "total_registered": 60,
+        "events": [
+            {
+                "id": "C_177",
+                "event": "Meetup",
+                "date": "16/10/2025",
+                "registered": 60,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Medellin",
+        "country": "Colombia",
+        "lat": 6.2697325,
+        "lng": -75.6025597,
+        "total_registered": 173,
+        "events": [
+            {
+                "id": "C_4",
+                "event": "Meetup",
+                "date": "10/05/2025",
+                "registered": 88,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_94",
+                "event": "Meetup",
+                "date": "16/08/2025",
+                "registered": 85,
+                "topics": "Cursor-curious"
+            }
+        ]
+    },
+    {
+        "city": "Mendoza",
+        "country": "Argentina",
+        "lat": -32.8894155,
+        "lng": -68.8446177,
+        "total_registered": 71,
+        "events": [
+            {
+                "id": "C_279",
+                "event": "Meetup",
+                "date": "13/12/2025",
+                "registered": 71,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Miami",
+        "country": "USA",
+        "lat": 25.7741566,
+        "lng": -80.1935973,
+        "total_registered": 331,
+        "events": [
+            {
+                "id": "C_247",
+                "event": "Meetup",
+                "date": "24/11/2025",
+                "registered": 331,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Milan",
+        "country": "Italy",
+        "lat": 45.4641943,
+        "lng": 9.1896346,
+        "total_registered": 10,
+        "events": [
+            {
+                "id": "C_132",
+                "event": "Meetup",
+                "date": "16/09/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_190",
+                "event": "Meetup",
+                "date": "23/10/2025",
+                "registered": 0,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Monterrey",
+        "country": "Mexico",
+        "lat": 25.6802019,
+        "lng": -100.315258,
+        "total_registered": 10,
+        "events": [
+            {
+                "id": "C_224",
+                "event": "Meetup",
+                "date": "14/11/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Montevideo",
+        "country": "Uruguay",
+        "lat": -34.9058916,
+        "lng": -56.1913095,
+        "total_registered": 420,
+        "events": [
+            {
+                "id": "C_16",
+                "event": "Meetup",
+                "date": "5/06/2025",
+                "registered": 120,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_115",
+                "event": "Meetup",
+                "date": "3/09/2025",
+                "registered": 200,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_269",
+                "event": "Cafe",
+                "date": "8/12/2025",
+                "registered": 100,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Montreal",
+        "country": "Canada",
+        "lat": 45.5031824,
+        "lng": -73.5698065,
+        "total_registered": 477,
+        "events": [
+            {
+                "id": "C_113",
+                "event": "Meetup",
+                "date": "3/09/2025",
+                "registered": 200,
+                "topics": "Cursor Intro "
+            },
+            {
+                "id": "C_209",
+                "event": "Cafe",
+                "date": "5/11/2025",
+                "registered": 277,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Morocco",
+        "country": "Morocco",
+        "lat": 28.3347722,
+        "lng": -10.3713379,
+        "total_registered": 30,
+        "events": [
+            {
+                "id": "C_204",
+                "event": "Meetup",
+                "date": "1/11/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_296",
+                "event": "Meetup",
+                "date": "20/12/2025",
+                "registered": 20,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Mumbai",
+        "country": "India",
+        "lat": 19.054999,
+        "lng": 72.8692035,
+        "total_registered": 30,
+        "events": [
+            {
+                "id": "C_225",
+                "event": "Meetup",
+                "date": "15/11/2025",
+                "registered": 10,
+                "topics": "Code"
+            },
+            {
+                "id": "C_239",
+                "event": "Cafe",
+                "date": "20/11/2025",
+                "registered": 20,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Munich",
+        "country": "Germany",
+        "lat": 48.1371079,
+        "lng": 11.5753822,
+        "total_registered": 85,
+        "events": [
+            {
+                "id": "C_207",
+                "event": "Meetup",
+                "date": "4/11/2025",
+                "registered": 85,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Nanjing",
+        "country": "China",
+        "lat": 32.0438284,
+        "lng": 118.7788631,
+        "total_registered": 221,
+        "events": [
+            {
+                "id": "C_86",
+                "event": "Meetup",
+                "date": "9/08/2025",
+                "registered": 221,
+                "topics": "Cursor-curious"
+            }
+        ]
+    },
+    {
+        "city": "Nantes",
+        "country": "France",
+        "lat": 47.2186371,
+        "lng": -1.5541362,
+        "total_registered": 25,
+        "events": [
+            {
+                "id": "C_44",
+                "event": "Meetup",
+                "date": "9/07/2025",
+                "registered": 25,
+                "topics": "Cursor-curious"
+            }
+        ]
+    },
+    {
+        "city": "New York",
+        "country": "USA",
+        "lat": 40.7127281,
+        "lng": -74.0060152,
+        "total_registered": 50,
+        "events": [
+            {
+                "id": "C_187",
+                "event": "Cafe",
+                "date": "21/10/2025",
+                "registered": 50,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Novi Sad",
+        "country": "Serbia",
+        "lat": 45.2551338,
+        "lng": 19.8451756,
+        "total_registered": 187,
+        "events": [
+            {
+                "id": "C_300",
+                "event": "Meetup",
+                "date": "24/12/2025",
+                "registered": 187,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Osaka",
+        "country": "Japan",
+        "lat": 34.6937569,
+        "lng": 135.5014539,
+        "total_registered": 50,
+        "events": [
+            {
+                "id": "C_240",
+                "event": "Meetup",
+                "date": "21/11/2025",
+                "registered": 50,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Oslo",
+        "country": "Norway",
+        "lat": 59.9133301,
+        "lng": 10.7389701,
+        "total_registered": 280,
+        "events": [
+            {
+                "id": "C_90",
+                "event": "Meetup",
+                "date": "14/08/2025",
+                "registered": 179,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_188",
+                "event": "Meetup",
+                "date": "21/10/2025",
+                "registered": 101,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Ottawa",
+        "country": "Canada",
+        "lat": 45.4208777,
+        "lng": -75.6901106,
+        "total_registered": 115,
+        "events": [
+            {
+                "id": "C_21",
+                "event": "Meetup",
+                "date": "12/06/2025",
+                "registered": 25,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_55",
+                "event": "Meetup",
+                "date": "17/07/2025",
+                "registered": 25,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_92",
+                "event": "Meetup",
+                "date": "14/08/2025",
+                "registered": 25,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_124",
+                "event": "Meetup",
+                "date": "12/09/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_180",
+                "event": "Meetup",
+                "date": "17/10/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_289",
+                "event": "Meetup",
+                "date": "19/12/2025",
+                "registered": 20,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Pakistan",
+        "country": "Pakistan",
+        "lat": 30.3308401,
+        "lng": 71.247499,
+        "total_registered": 291,
+        "events": [
+            {
+                "id": "C_40",
+                "event": "Meetup",
+                "date": "4/07/2025",
+                "registered": 271,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_253",
+                "event": "Meetup",
+                "date": "28/11/2025",
+                "registered": 20,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Pakistan at GIKI",
+        "country": "Pakistan",
+        "lat": 34.0701,
+        "lng": 72.6436,
+        "total_registered": 94,
+        "events": [
+            {
+                "id": "C_221",
+                "event": "Meetup",
+                "date": "13/11/2025",
+                "registered": 94,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Panama",
+        "country": "Panama",
+        "lat": 8.9824,
+        "lng": -79.5199,
+        "total_registered": 49,
+        "events": [
+            {
+                "id": "C_259",
+                "event": "Meetup",
+                "date": "2/12/2025",
+                "registered": 49,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Paris",
+        "country": "France",
+        "lat": 48.8588897,
+        "lng": 2.320041,
+        "total_registered": 85,
+        "events": [
+            {
+                "id": "C_46",
+                "event": "Meetup",
+                "date": "10/07/2025",
+                "registered": 75,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_130",
+                "event": "Meetup",
+                "date": "15/09/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Pelotas",
+        "country": "Brazil",
+        "lat": -31.7699736,
+        "lng": -52.3410161,
+        "total_registered": 10,
+        "events": [
+            {
+                "id": "C_118",
+                "event": "Meetup",
+                "date": "6/09/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Pereira",
+        "country": "Colombia",
+        "lat": 4.7854606,
+        "lng": -75.788322,
+        "total_registered": 42,
+        "events": [
+            {
+                "id": "C_291",
+                "event": "Cafe",
+                "date": "19/12/2025",
+                "registered": 42,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Perth",
+        "country": "Australia",
+        "lat": -31.9558967,
+        "lng": 115.8605784,
+        "total_registered": 141,
+        "events": [
+            {
+                "id": "C_84",
+                "event": "Meetup",
+                "date": "8/08/2025",
+                "registered": 91,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_202",
+                "event": "Meetup",
+                "date": "30/10/2025",
+                "registered": 50,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Peru",
+        "country": "Peru",
+        "lat": -9.19,
+        "lng": -75.0152,
+        "total_registered": 30,
+        "events": [
+            {
+                "id": "C_158",
+                "event": "Hackathon",
+                "date": "3/10/2025",
+                "registered": 20,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_170",
+                "event": "Cafe",
+                "date": "11/10/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Philadelphia",
+        "country": "USA",
+        "lat": 39.9527237,
+        "lng": -75.1635262,
+        "total_registered": 167,
+        "events": [
+            {
+                "id": "C_91",
+                "event": "Meetup",
+                "date": "14/08/2025",
+                "registered": 93,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_133",
+                "event": "Meetup",
+                "date": "17/09/2025",
+                "registered": 74,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Philippines",
+        "country": "Philippines",
+        "lat": 12.7503486,
+        "lng": 122.7312101,
+        "total_registered": 202,
+        "events": [
+            {
+                "id": "C_35",
+                "event": "Meetup",
+                "date": "28/06/2025",
+                "registered": 76,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_168",
+                "event": "Meetup",
+                "date": "11/10/2025",
+                "registered": 126,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Pittsburgh",
+        "country": "USA",
+        "lat": 40.4406968,
+        "lng": -80.0025666,
+        "total_registered": 60,
+        "events": [
+            {
+                "id": "C_112",
+                "event": "Meetup",
+                "date": "3/09/2025",
+                "registered": 60,
+                "topics": "Vide Coding"
+            }
+        ]
+    },
+    {
+        "city": "Prague",
+        "country": "Czech Republic",
+        "lat": 50.0874654,
+        "lng": 14.4212535,
+        "total_registered": 400,
+        "events": [
+            {
+                "id": "C_12",
+                "event": "Meetup",
+                "date": "27/05/2025",
+                "registered": 400,
+                "topics": "Cursor-curious"
+            }
+        ]
+    },
+    {
+        "city": "Puerto Madryn",
+        "country": "Argentina",
+        "lat": -42.7673414,
+        "lng": -65.0365942,
+        "total_registered": 15,
+        "events": [
+            {
+                "id": "C_292",
+                "event": "Meetup",
+                "date": "19/12/2025",
+                "registered": 15,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Pune",
+        "country": "India",
+        "lat": 18.5213738,
+        "lng": 73.8545071,
+        "total_registered": 76,
+        "events": [
+            {
+                "id": "C_151",
+                "event": "Meetup",
+                "date": "27/09/2025",
+                "registered": 76,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Quito",
+        "country": "Ecuador",
+        "lat": -0.2201641,
+        "lng": -78.5123274,
+        "total_registered": 75,
+        "events": [
+            {
+                "id": "C_252",
+                "event": "Meetup",
+                "date": "27/11/2025",
+                "registered": 75,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Rabat",
+        "country": "Morocco",
+        "lat": 34.0218454,
+        "lng": -6.8408929,
+        "total_registered": 20,
+        "events": [
+            {
+                "id": "C_266",
+                "event": "Meetup",
+                "date": "6/12/2025",
+                "registered": 20,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Resistencia",
+        "country": "Argentina",
+        "lat": -27.6048829,
+        "lng": -59.1932003,
+        "total_registered": 100,
+        "events": [
+            {
+                "id": "C_273",
+                "event": "Meetup",
+                "date": "10/12/2025",
+                "registered": 100,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Rio de Janeiro",
+        "country": "Brazil",
+        "lat": -22.9110137,
+        "lng": -43.2093727,
+        "total_registered": 84,
+        "events": [
+            {
+                "id": "C_97",
+                "event": "Meetup",
+                "date": "20/08/2025",
+                "registered": 84,
+                "topics": "Cursor-curious"
+            }
+        ]
+    },
+    {
+        "city": "Riyadh",
+        "country": "Saudi Arabia",
+        "lat": 23.333333,
+        "lng": 45.333333,
+        "total_registered": 70,
+        "events": [
+            {
+                "id": "C_13",
+                "event": "Meetup",
+                "date": "28/05/2025",
+                "registered": 25,
+                "topics": "future of programming with AI"
+            },
+            {
+                "id": "C_70",
+                "event": "Meetup",
+                "date": "30/07/2025",
+                "registered": 25,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_301",
+                "event": "Workshop",
+                "date": "25/12/2025",
+                "registered": 20,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "San Diego",
+        "country": "USA",
+        "lat": 32.7174202,
+        "lng": -117.162772,
+        "total_registered": 171,
+        "events": [
+            {
+                "id": "C_103",
+                "event": "Hackathon",
+                "date": "23/08/2025",
+                "registered": 25,
+                "topics": "Hack Day"
+            },
+            {
+                "id": "C_231",
+                "event": "Cafe",
+                "date": "17/11/2025",
+                "registered": 146,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "San Francisco",
+        "country": "USA",
+        "lat": 37.7879363,
+        "lng": -122.4075201,
+        "total_registered": 90,
+        "events": [
+            {
+                "id": "C_80",
+                "event": "Meetup",
+                "date": "2/08/2025",
+                "registered": 30,
+                "topics": "Ambassador Social"
+            },
+            {
+                "id": "C_131",
+                "event": "Cafe",
+                "date": "15/09/2025",
+                "registered": 40,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_237",
+                "event": "Meetup",
+                "date": "19/11/2025",
+                "registered": 20,
+                "topics": "Women in AI"
+            }
+        ]
+    },
+    {
+        "city": "San Salvador",
+        "country": "El Salvador",
+        "lat": 13.697629,
+        "lng": -89.191156,
+        "total_registered": 625,
+        "events": [
+            {
+                "id": "C_88",
+                "event": "Meetup",
+                "date": "12/08/2025",
+                "registered": 181,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_101",
+                "event": "Workshop",
+                "date": "23/08/2025",
+                "registered": 62,
+                "topics": "Workshop"
+            },
+            {
+                "id": "C_166",
+                "event": "Cafe",
+                "date": "10/10/2025",
+                "registered": 100,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_212",
+                "event": "Workshop",
+                "date": "7/11/2025",
+                "registered": 85,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_217",
+                "event": "Cafe",
+                "date": "8/11/2025",
+                "registered": 109,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_278",
+                "event": "cafe",
+                "date": "13/12/2025",
+                "registered": 88,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "San Salvador ",
+        "country": "El Salvador",
+        "lat": 13.697629,
+        "lng": -89.191156,
+        "total_registered": 36,
+        "events": [
+            {
+                "id": "C_159",
+                "event": "Hack",
+                "date": "4/10/2025",
+                "registered": 36,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Santiago",
+        "country": "Australia",
+        "lat": -33.8862303,
+        "lng": 151.279761,
+        "total_registered": 136,
+        "events": [
+            {
+                "id": "C_83",
+                "event": "Meetup",
+                "date": "6/08/2025",
+                "registered": 136,
+                "topics": "Cursor-curious"
+            }
+        ]
+    },
+    {
+        "city": "Sao Paulo",
+        "country": "Brazil",
+        "lat": -23.5506507,
+        "lng": -46.6333824,
+        "total_registered": 111,
+        "events": [
+            {
+                "id": "C_22",
+                "event": "Meetup",
+                "date": "13/06/2025",
+                "registered": 81,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_251",
+                "event": "Cafe",
+                "date": "27/11/2025",
+                "registered": 30,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Seattle",
+        "country": "USA",
+        "lat": 47.6038321,
+        "lng": -122.330062,
+        "total_registered": 340,
+        "events": [
+            {
+                "id": "C_34",
+                "event": "Meetup",
+                "date": "24/06/2025",
+                "registered": 302,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_175",
+                "event": "Livestream",
+                "date": "16/10/2025",
+                "registered": 38,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Seattle",
+        "country": "usa",
+        "lat": 47.6038321,
+        "lng": -122.330062,
+        "total_registered": 95,
+        "events": [
+            {
+                "id": "C_176",
+                "event": "Meetup",
+                "date": "16/10/2025",
+                "registered": 95,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Seoul",
+        "country": "South Korea",
+        "lat": 37.5666791,
+        "lng": 126.9782914,
+        "total_registered": 155,
+        "events": [
+            {
+                "id": "C_23",
+                "event": "Meetup",
+                "date": "13/06/2025",
+                "registered": 145,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_191",
+                "event": "Meetup",
+                "date": "24/10/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Shanghai",
+        "country": "China",
+        "lat": 31.2312707,
+        "lng": 121.4700152,
+        "total_registered": 696,
+        "events": [
+            {
+                "id": "C_93",
+                "event": "Meetup",
+                "date": "16/08/2025",
+                "registered": 510,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_128",
+                "event": "Workshop",
+                "date": "14/09/2025",
+                "registered": 29,
+                "topics": "Vide Coding"
+            },
+            {
+                "id": "C_148",
+                "event": "Workshop",
+                "date": "26/09/2025",
+                "registered": 20,
+                "topics": "Code Fun"
+            },
+            {
+                "id": "C_288",
+                "event": "Cafe",
+                "date": "19/12/2025",
+                "registered": 137,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.5445741,
+        "lng": 114.0545429,
+        "total_registered": 462,
+        "events": [
+            {
+                "id": "C_18",
+                "event": "Meetup",
+                "date": "8/06/2025",
+                "registered": 325,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_38",
+                "event": "Hackathon",
+                "date": "2/07/2025",
+                "registered": 137,
+                "topics": "Hackthon"
+            }
+        ]
+    },
+    {
+        "city": "Singapore",
+        "country": "Singapore",
+        "lat": 1.357107,
+        "lng": 103.8194992,
+        "total_registered": 980,
+        "events": [
+            {
+                "id": "C_58",
+                "event": "Meetup",
+                "date": "24/07/2025",
+                "registered": 480,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_179",
+                "event": "Hackathon",
+                "date": "17/10/2025",
+                "registered": 500,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Sophia Antipolis",
+        "country": "France",
+        "lat": 43.6195225,
+        "lng": 7.0518158,
+        "total_registered": 35,
+        "events": [
+            {
+                "id": "C_211",
+                "event": "Workshop",
+                "date": "6/11/2025",
+                "registered": 35,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Stockholm",
+        "country": "Sweden",
+        "lat": 59.3251172,
+        "lng": 18.0710935,
+        "total_registered": 193,
+        "events": [
+            {
+                "id": "C_2",
+                "event": "Meetup",
+                "date": "8/05/2025",
+                "registered": 193,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Surabaya",
+        "country": "Indonesia",
+        "lat": -7.2462836,
+        "lng": 112.7377674,
+        "total_registered": 223,
+        "events": [
+            {
+                "id": "C_24",
+                "event": "Meetup",
+                "date": "14/06/2025",
+                "registered": 50,
+                "topics": "creating a website"
+            },
+            {
+                "id": "C_61",
+                "event": "Meetup",
+                "date": "26/07/2025",
+                "registered": 46,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_76",
+                "event": "Meetup",
+                "date": "2/08/2025",
+                "registered": 8,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_167",
+                "event": "Hackathon",
+                "date": "10/10/2025",
+                "registered": 70,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_283",
+                "event": "Meetup",
+                "date": "13/12/2025",
+                "registered": 49,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Sydney",
+        "country": "Australia",
+        "lat": -33.8698439,
+        "lng": 151.2082848,
+        "total_registered": 803,
+        "events": [
+            {
+                "id": "C_43",
+                "event": "Meetup",
+                "date": "9/07/2025",
+                "registered": 150,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_120",
+                "event": "Meetup",
+                "date": "10/09/2025",
+                "registered": 145,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_198",
+                "event": "Cafe",
+                "date": "28/10/2025",
+                "registered": 212,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_220",
+                "event": "Meetup",
+                "date": "13/11/2025",
+                "registered": 155,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_285",
+                "event": "Workshop",
+                "date": "17/12/2025",
+                "registered": 141,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Taipei",
+        "country": "Taiwan",
+        "lat": 25.0375198,
+        "lng": 121.5636796,
+        "total_registered": 74,
+        "events": [
+            {
+                "id": "C_29",
+                "event": "Meetup",
+                "date": "22/06/2025",
+                "registered": 74,
+                "topics": "AI-powered coding tips"
+            }
+        ]
+    },
+    {
+        "city": "Tallinn",
+        "country": "Estonia",
+        "lat": 59.4372419,
+        "lng": 24.7572802,
+        "total_registered": 262,
+        "events": [
+            {
+                "id": "C_27",
+                "event": "Meetup",
+                "date": "19/06/2025",
+                "registered": 77,
+                "topics": "hack night"
+            },
+            {
+                "id": "C_89",
+                "event": "Hackathon",
+                "date": "14/08/2025",
+                "registered": 85,
+                "topics": "Hack"
+            },
+            {
+                "id": "C_116",
+                "event": "Meetup",
+                "date": "4/09/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_153",
+                "event": "Hackathon",
+                "date": "28/09/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_186",
+                "event": "Cafe",
+                "date": "20/10/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_210",
+                "event": "Meetup",
+                "date": "6/11/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_258",
+                "event": "Cafe",
+                "date": "1/12/2025",
+                "registered": 40,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_287",
+                "event": "Meetup",
+                "date": "18/12/2025",
+                "registered": 20,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Tandil",
+        "country": "Argentina",
+        "lat": -37.3282887,
+        "lng": -59.1356957,
+        "total_registered": 57,
+        "events": [
+            {
+                "id": "C_286",
+                "event": "Meetup",
+                "date": "17/12/2025",
+                "registered": 57,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Tangerang",
+        "country": "Indonesia",
+        "lat": -6.1761924,
+        "lng": 106.6382161,
+        "total_registered": 111,
+        "events": [
+            {
+                "id": "C_87",
+                "event": "Meetup",
+                "date": "9/08/2025",
+                "registered": 111,
+                "topics": "Cursor-curious"
+            }
+        ]
+    },
+    {
+        "city": "Tanta",
+        "country": "Egypt",
+        "lat": 30.7833666,
+        "lng": 30.9982536,
+        "total_registered": 10,
+        "events": [
+            {
+                "id": "C_154",
+                "event": "Meetup",
+                "date": "28/09/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Tanzania",
+        "country": "Tanzania",
+        "lat": -6.5247123,
+        "lng": 35.7878438,
+        "total_registered": 31,
+        "events": [
+            {
+                "id": "C_100",
+                "event": "Meetup",
+                "date": "23/08/2025",
+                "registered": 31,
+                "topics": "Cursor-curious"
+            }
+        ]
+    },
+    {
+        "city": "Tartu",
+        "country": "Estonia",
+        "lat": 58.3779528,
+        "lng": 26.7290023,
+        "total_registered": 10,
+        "events": [
+            {
+                "id": "C_250",
+                "event": "Meetup",
+                "date": "26/11/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Tbilisi",
+        "country": "Georgia",
+        "lat": 41.6934591,
+        "lng": 44.8014495,
+        "total_registered": 21,
+        "events": [
+            {
+                "id": "C_140",
+                "event": "Hackathon",
+                "date": "20/09/2025",
+                "registered": 21,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Tel Aviv",
+        "country": "Israel",
+        "lat": 32.0852997,
+        "lng": 34.7818064,
+        "total_registered": 1170,
+        "events": [
+            {
+                "id": "C_5",
+                "event": "Meetup",
+                "date": "12/05/2025",
+                "registered": 200,
+                "topics": "Founder"
+            },
+            {
+                "id": "C_66",
+                "event": "Meetup",
+                "date": "27/07/2025",
+                "registered": 278,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_197",
+                "event": "Meetup",
+                "date": "26/10/2025",
+                "registered": 292,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_230",
+                "event": "Meetup",
+                "date": "17/11/2025",
+                "registered": 400,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Tlaxcala",
+        "country": "Mexico",
+        "lat": 19.416667,
+        "lng": -98.166667,
+        "total_registered": 144,
+        "events": [
+            {
+                "id": "C_219",
+                "event": "Meetup",
+                "date": "12/11/2025",
+                "registered": 144,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Togo",
+        "country": "Togo",
+        "lat": 8.6195,
+        "lng": 0.8248,
+        "total_registered": 47,
+        "events": [
+            {
+                "id": "C_149",
+                "event": "Workshop",
+                "date": "27/09/2025",
+                "registered": 47,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Tokyo",
+        "country": "Japan",
+        "lat": 35.6768601,
+        "lng": 139.7638947,
+        "total_registered": 949,
+        "events": [
+            {
+                "id": "C_17",
+                "event": "Meetup",
+                "date": "6/05/2025",
+                "registered": 349,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_164",
+                "event": "Workshop",
+                "date": "10/10/2025",
+                "registered": 100,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_200",
+                "event": "Meetup",
+                "date": "29/10/2025",
+                "registered": 500,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Toronto",
+        "country": "Canada",
+        "lat": 43.6534817,
+        "lng": -79.3839347,
+        "total_registered": 180,
+        "events": [
+            {
+                "id": "C_7",
+                "event": "Meetup",
+                "date": "15/05/2025",
+                "registered": 25,
+                "topics": "Diferente temas"
+            },
+            {
+                "id": "C_67",
+                "event": "Hackathon",
+                "date": "27/07/2025",
+                "registered": 25,
+                "topics": "Hackthon"
+            },
+            {
+                "id": "C_96",
+                "event": "Meetup",
+                "date": "18/08/2025",
+                "registered": 25,
+                "topics": "Designers"
+            },
+            {
+                "id": "C_173",
+                "event": "Meetup",
+                "date": "14/10/2025",
+                "registered": 65,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_257",
+                "event": "Cafe",
+                "date": "30/11/2025",
+                "registered": 40,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "USA",
+        "country": "USA",
+        "lat": 39.7837304,
+        "lng": -100.445882,
+        "total_registered": 175,
+        "events": [
+            {
+                "id": "C_174",
+                "event": "Webinar",
+                "date": "15/10/2025",
+                "registered": 175,
+                "topics": "Building Beautiful Interfaces"
+            }
+        ]
+    },
+    {
+        "city": "Vadodara",
+        "country": "India",
+        "lat": 22.2973142,
+        "lng": 73.1942567,
+        "total_registered": 173,
+        "events": [
+            {
+                "id": "C_277",
+                "event": "Cafe",
+                "date": "13/12/2025",
+                "registered": 173,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Valdivia",
+        "country": "Chile",
+        "lat": -39.8141262,
+        "lng": -73.2459859,
+        "total_registered": 20,
+        "events": [
+            {
+                "id": "C_290",
+                "event": "Meetup",
+                "date": "19/12/2025",
+                "registered": 20,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Vancouver",
+        "country": "Canada",
+        "lat": 49.2608724,
+        "lng": -123.113952,
+        "total_registered": 340,
+        "events": [
+            {
+                "id": "C_42",
+                "event": "Meetup",
+                "date": "8/07/2025",
+                "registered": 96,
+                "topics": "Cursor-curious"
+            },
+            {
+                "id": "C_125",
+                "event": "Workshop",
+                "date": "13/09/2025",
+                "registered": 10,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_196",
+                "event": "Cafe",
+                "date": "25/10/2025",
+                "registered": 234,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Victoria",
+        "country": "Canada",
+        "lat": 48.4283182,
+        "lng": -123.364953,
+        "total_registered": 158,
+        "events": [
+            {
+                "id": "C_147",
+                "event": "Hackathon",
+                "date": "26/09/2025",
+                "registered": 94,
+                "topics": "Use Cursor"
+            },
+            {
+                "id": "C_284",
+                "event": "Cafe",
+                "date": "14/12/2025",
+                "registered": 64,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Vilnius",
+        "country": "Lithuania",
+        "lat": 54.6870458,
+        "lng": 25.2829111,
+        "total_registered": 5,
+        "events": [
+            {
+                "id": "C_123",
+                "event": "Hack",
+                "date": "12/09/2025",
+                "registered": 5,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Virtual",
+        "country": "Virtual",
+        "lat": 22.5386963,
+        "lng": 113.9400236,
+        "total_registered": 30,
+        "events": [
+            {
+                "id": "C_9",
+                "event": "Community",
+                "date": "22/05/2025",
+                "registered": 30,
+                "topics": " Cofounder/CEO"
+            }
+        ]
+    },
+    {
+        "city": "Warsaw",
+        "country": "Poland",
+        "lat": 52.2333742,
+        "lng": 21.0711489,
+        "total_registered": 175,
+        "events": [
+            {
+                "id": "C_185",
+                "event": "Meetup",
+                "date": "20/10/2025",
+                "registered": 175,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Wuhan",
+        "country": "China",
+        "lat": 30.5951051,
+        "lng": 114.2999353,
+        "total_registered": 200,
+        "events": [
+            {
+                "id": "C_127",
+                "event": "Meetup",
+                "date": "13/09/2025",
+                "registered": 200,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Xiamen",
+        "country": "China",
+        "lat": 24.5438732,
+        "lng": 118.0768065,
+        "total_registered": 200,
+        "events": [
+            {
+                "id": "C_150",
+                "event": "Meetup",
+                "date": "27/09/2025",
+                "registered": 200,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Xian",
+        "country": "China",
+        "lat": 38.1904931,
+        "lng": 116.1191021,
+        "total_registered": 200,
+        "events": [
+            {
+                "id": "C_141",
+                "event": "Meetup",
+                "date": "20/09/2025",
+                "registered": 200,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Zarzal",
+        "country": "Colombia",
+        "lat": 4.393943,
+        "lng": -76.0706472,
+        "total_registered": 35,
+        "events": [
+            {
+                "id": "C_146",
+                "event": "Workshop",
+                "date": "25/09/2025",
+                "registered": 35,
+                "topics": "Use Cursor"
+            }
+        ]
+    },
+    {
+        "city": "Zürich",
+        "country": "Switzerland",
+        "lat": 47.3744489,
+        "lng": 8.5410422,
+        "total_registered": 105,
+        "events": [
+            {
+                "id": "C_47",
+                "event": "Meetup",
+                "date": "10/07/2025",
+                "registered": 105,
+                "topics": "Cursor-curious"
+            }
+        ]
+    },
+    {
+        "city": "virtual",
+        "country": "virtual",
+        "lat": 22.5386963,
+        "lng": 113.9400236,
+        "total_registered": 89,
+        "events": [
+            {
+                "id": "C_107",
+                "event": "Webinar",
+                "date": "27/08/2025",
+                "registered": 89,
+                "topics": "Building Beautiful Interfaces"
+            }
+        ]
+    }
+]
